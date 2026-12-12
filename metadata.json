@@ -1,0 +1,10 @@
+{
+  "name": "SakuJalan",
+  "description": "AI-powered voice money tracker for travelers to log expenses, handle split bills, and monitor vacation budgets effortlessly.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
